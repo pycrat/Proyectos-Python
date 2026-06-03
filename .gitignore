@@ -1,0 +1,8 @@
+consultorio.db
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
